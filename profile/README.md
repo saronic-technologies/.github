@@ -19,7 +19,7 @@ Here are some projects we support / use / maintain.
 
 ## Join our team
 
-Check out our [job listings](https://jobs.lever.co/saronic)
+Check out our [job listings](https://www.saronic.com/careers)
 
 It is strongly encouraged to contribute to the projects listed above if you are applying to the software team. Send an email to software@saronic.com if you have contributed. 
 
